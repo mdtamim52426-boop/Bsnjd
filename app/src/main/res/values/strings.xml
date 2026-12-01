@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">PureShield</string>
+    <string name="device_admin_description">PureShield Device Administrator locks the app to prevent unauthorized uninstallation or bypassing adult content blocks.</string>
+    <string name="accessibility_service_description">PureShield Accessibility Service inspects browser URLs and text to block adult/pornographic content and protects against tampering or unauthorized uninstallation without password.</string>
+</resources>
